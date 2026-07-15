@@ -1,0 +1,28 @@
+{
+    "files.associations": {
+        "string_view": "c"
+    }
+
+    
+        "version": 4,
+        "configurations": [
+            {
+                "name": "Win32",
+                "includePath": [
+                    "C:/MinGW/include",              // Path to MinGW include folder
+                    "C:/MinGW/lib/gcc/mingw32/9.3.0/include/c++",  // GCC C++ standard library path
+                    "C:/MinGW/lib/gcc/mingw32/9.3.0/include/c++/mingw32",
+                    "${workspaceFolder}/**"
+                ],
+                "defines": [],
+                "intelliSenseMode": "gcc-x64",
+                "compilerPath": "C:/MinGW/bin/g++.exe",    // Path to g++ compiler
+                "cStandard": "c11",
+                "cppStandard": "c++17",
+                "windowsSdkVersion": "10.0.18362.0"
+            }
+        ]
+    
+    
+}
+
